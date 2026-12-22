@@ -8,6 +8,10 @@ error: associated function in `impl` without body
  --> tests/ui/extra-arg.rs:9:5
   |
 9 |     pub fn ref_cast(s: &String, wat: i32) -> &Self;
-  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^-
-  |                                                   |
-  |                                                   help: provide a definition for the function: `{ <body> }`
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |
+help: provide a definition for the function
+  |
+9 -     pub fn ref_cast(s: &String, wat: i32) -> &Self;
+9 +     pub fn ref_cast(s: &String, wat: i32) -> &Self { <body> }
+  |
